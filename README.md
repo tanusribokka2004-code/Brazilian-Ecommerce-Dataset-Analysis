@@ -89,7 +89,8 @@ Brazilian-E-Commerce-SQL-Analysis/
 │   └── CSV files
 │
 ├── SQL_Queries/
-│   └── ecommerce_analysis.sql
+│   └── SQL Query1.sql
+    └── brazilian_ecommerce_dataset.sql
 │
 └── README.md
 ```
