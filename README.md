@@ -90,7 +90,7 @@ Brazilian-E-Commerce-SQL-Analysis/
 │
 ├── SQL_Queries/
 │   └── SQL Query1.sql
-    └── brazilian_ecommerce_dataset.sql
+|   └── brazilian_ecommerce_dataset.sql
 │
 └── README.md
 ```
